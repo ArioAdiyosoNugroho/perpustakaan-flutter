@@ -1,0 +1,51 @@
+name: perpustakaan
+description: "Aplikasi Perpustakaan Digital."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ── Networking ─────────────────────────────────────────────
+  dio: ^5.4.0
+
+  # ── State Management ───────────────────────────────────────
+  flutter_riverpod: ^2.5.1
+
+  # ── Routing ────────────────────────────────────────────────
+  go_router: ^14.0.0
+
+  # ── Local Storage ──────────────────────────────────────────
+  flutter_secure_storage: ^9.2.2   # simpan token (aman)
+  shared_preferences: ^2.3.0       # simpan preferensi ringan
+
+  # ── UI ─────────────────────────────────────────────────────
+  cached_network_image: ^3.3.1     # gambar cover buku dari URL
+  shimmer: ^3.0.0                  # efek loading skeleton
+
+  # ── Upload Gambar ──────────────────────────────────────────
+  image_picker: ^1.1.2             # upload avatar profil
+
+  # ── Google Sign In ─────────────────────────────────────────
+  google_sign_in: ^6.2.1
+
+  # ── Format Tanggal ─────────────────────────────────────────
+  intl: ^0.20.2
+
+  # ── Cek Koneksi Internet ───────────────────────────────────
+  connectivity_plus: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
